@@ -1,0 +1,46 @@
+.loader {
+  position: fixed;
+  inset: 0;
+
+  background: #f6f2ea;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 99999;
+}
+
+.loader-sri {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+
+  font-size: 2rem;
+
+  margin-bottom: -10px;
+}
+
+.loader-astra {
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: clamp(4rem, 10vw, 8rem);
+
+  letter-spacing: 8px;
+
+  font-weight: 400;
+}
+
+.loader-ganesha {
+  width: min(250px, 70vw);
+
+  margin: 20px 0;
+}
+
+.loader-line {
+  height: 3px;
+
+  background: #b56a36;
+
+  border-radius: 999px;
+}

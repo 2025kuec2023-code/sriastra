@@ -1,0 +1,126 @@
+.about {
+  min-height: 100vh;
+  background: #f6f2ea;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  align-items: center;
+
+  gap: 100px;
+
+  padding: 80px 10%;
+}
+
+.about-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+}
+
+.about-content {
+  max-width: 650px;
+}
+
+.about-content h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(3rem, 5vw, 5rem);
+  font-weight: 500;
+  color: #1f1f1f;
+}
+
+.about-divider {
+  width: 90px;
+  height: 3px;
+  background: #b56a36;
+  margin: 20px 0 30px;
+  border-radius: 999px;
+}
+
+.about-quote {
+  font-family: "Noto Serif Devanagari", serif;
+  font-size: 1.2rem;
+  color: #b56a36;
+  margin-bottom: 25px;
+  line-height: 1.8;
+}
+
+.about-description {
+  font-size: 1.1rem;
+  line-height: 1.9;
+  color: #333;
+  margin-bottom: 35px;
+}
+
+.about-highlights {
+  display: flex;
+  gap: 20px;
+}
+
+.highlight-card {
+  flex: 1;
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+  transition: transform 0.3s ease;
+}
+
+.highlight-card:hover {
+  transform: translateY(-5px);
+}
+
+.highlight-card h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+}
+
+.highlight-card p {
+  line-height: 1.8;
+  color: #444;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+  .about {
+    gap: 60px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .about {
+    grid-template-columns: 1fr;
+    text-align: center;
+
+    gap: 50px;
+
+    padding: 60px 25px;
+  }
+
+  .about-divider {
+    margin: 20px auto 30px;
+  }
+
+  .about-highlights {
+    flex-direction: column;
+  }
+
+  .about-img {
+    max-width: 320px;
+  }
+}

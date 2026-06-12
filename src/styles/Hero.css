@@ -1,0 +1,122 @@
+.hero {
+  min-height: 100vh;
+  background: #f6f2ea;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+
+  padding-top: 40px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 80px;
+}
+
+.sri {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-weight: 500;
+
+  font-size: clamp(2rem, 4vw, 3rem);
+
+  color: #1f1f1f;
+
+  margin-bottom: -10px;
+}
+
+.astra {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 400;
+
+  font-size: clamp(5rem, 12vw, 10rem);
+
+  letter-spacing: 8px;
+  color: #1f1f1f;
+
+  line-height: 1;
+
+  margin-bottom: 20px;
+}
+
+.ganesha {
+  width: min(450px, 85vw);
+  height: auto;
+
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+.shloka {
+  font-family: "Noto Serif Devanagari", serif;
+
+  max-width: 900px;
+
+  line-height: 2;
+
+  font-size: clamp(1rem, 2vw, 1.5rem);
+
+  color: #1f1f1f;
+}
+
+.shloka p {
+  margin-bottom: 12px;
+}
+
+.underline {
+  width: 100px;
+  height: 2px;
+
+  background: #b56a36;
+
+  margin-top: 30px;
+
+  border-radius: 999px;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+  .astra {
+    letter-spacing: 6px;
+  }
+
+  .ganesha {
+    width: min(400px, 85vw);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 30px;
+    padding-bottom: 60px;
+  }
+
+  .sri {
+    margin-bottom: -5px;
+  }
+
+  .astra {
+    letter-spacing: 4px;
+  }
+
+  .ganesha {
+    width: min(320px, 90vw);
+    margin-bottom: 30px;
+  }
+
+  .shloka {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .underline {
+    width: 80px;
+  }
+}
+.ganesha {
+  will-change: transform;
+}
